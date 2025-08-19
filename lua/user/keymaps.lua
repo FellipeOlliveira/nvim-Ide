@@ -1,0 +1,51 @@
+
+--Leader Key -> Space "<Leader>"
+vim.g.mapleader = ";"
+vim.g.maplocalleader = ";"
+
+
+-- Leader + q : Open / Close TreeView
+vim.api.nvim_set_keymap("n",'<Leader>q',"NvimTreeToggle<CR>", { noremap = true , silent = true})
+
+-- Leader + w Close  File 
+vim.api.nvim_set_keymap("n", "<Leader>s",":q<CR>", { noremap = true , silent = true })
+
+
+-- Leader + s : Save File 
+vim.api.nvim_set_keymap("i",'<Leader>s',"<Esc>:w<CR>", { noremap = true , silent = true})
+
+
+-- Leader + w : Save and Close File
+vim.api.nvim_set_keymap("i",'<Leader>w',"<Esc>:wq<CR>", { noremap = true , silent = true})
+
+
+-- Leader + j : focar na árvore
+vim.api.nvim_set_keymap("n", "<Leader>j", ":NvimTreeFocus<CR>", { noremap = true, silent = true })
+
+
+-- Leader + h : recarregar árvore
+vim.api.nvim_set_keymap("n", "<Leader>h", ":NvimTreeRefresh<CR>", { noremap = true, silent = true })
+
+
+-- Leader + k : criar novo arquivo dentro da árvore
+vim.api.nvim_set_keymap("n", "<Leader>k", ":lua require'nvim-tree.api'.fs.create()<CR>", { noremap = true, silent = true })
+
+
+-- Leader + l : deletar arquivo selecionado
+vim.api.nvim_set_keymap("n", "<Leader>l", ":lua require'nvim-tree.api'.fs.remove()<CR>", { noremap = true, silent = true })
+
+
+-- Leader + r : renomear arquivo selecionado
+vim.api.nvim_set_keymap("n", "<Leader>r", ":lua require'nvim-tree.api'.fs.rename()<CR>", { noremap = true, silent = true })
+
+-- Leader + e : buscar arquivo
+vim.api.nvim_set_keymap("n","<Leader>e",":lua require('telescope.builtin').find_files()<CR>",{ noremap = true, silent = true} )
+
+-- Leader + g : Neo Git
+vim.api.nvim_set_keymap("n", "<Leader>g", ":Neogit<CR>", { noremap = true, silent = true })
+
+-- Leader + d : buscar texto/nome dentro dos arquivos
+--vim.api.nvim_set_keymap("n","<Leader>d",":lua require('telescope.builtin').find_files()<CR>",{ noremap = true, silent = true} )
+
+
+
