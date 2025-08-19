@@ -47,5 +47,15 @@ vim.api.nvim_set_keymap("n", "<Leader>g", ":Neogit<CR>", { noremap = true, silen
 -- Leader + d : buscar texto/nome dentro dos arquivos
 --vim.api.nvim_set_keymap("n","<Leader>d",":lua require('telescope.builtin').find_files()<CR>",{ noremap = true, silent = true} )
 
+-- Gitsigns
+
+-- Leader + xc : Stage Changes
+vim.keymap.set("n", "<leader>xc", ":Gitsigns stage_hunk<CR>")
+
+-- Leader + xd : Reset Changes
+vim.keymap.set("n", "<leader>xd", ":Gitsigns reset_hunk<CR>")
+
+-- Leader + xz : Preview Changes
+vim.keymap.set("n", "<leader>xz", ":Gitsigns preview_hunk<CR>")
 
 
