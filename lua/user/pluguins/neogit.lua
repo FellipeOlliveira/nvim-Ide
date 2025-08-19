@@ -4,11 +4,17 @@ return {
     dependencies = "nvim-lua/plenary.nvim",
     config = function()
       require("neogit").setup({
-        -- Opções básicas
         integrations = {
-          telescope = true,  -- integração com telescope
+          telescope = true,
         },
       })
+    end,
+  },
+
+  {
+    "lewis6991/gitsigns.nvim",
+    config = function()
+      require("gitsigns").setup()
     end,
   },
 }
