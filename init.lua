@@ -1,6 +1,6 @@
 
 
---Inicializa o Gerenciador de Pluguins(lazy)
+-- Inicia o Gerenciador de pluguins(Lazy)
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 vim.opt.rtp:prepend(lazypath)
 
